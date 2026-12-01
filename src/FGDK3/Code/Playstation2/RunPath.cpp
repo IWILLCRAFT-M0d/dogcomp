@@ -9,9 +9,9 @@
 #include "mem.h"
 #include <eekernel.h>
 
-#include "FGDK3/Playstation2/Thread.h"
-#include "FGDK3/Playstation2/RunPath.h"
-#include "FGDK3/Playstation2/File_CD.h"
+#include "Playstation2/Thread.h"
+#include "Playstation2/RunPath.h"
+#include "Playstation2/File_CD.h"
 
 
 

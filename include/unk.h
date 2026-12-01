@@ -3,10 +3,10 @@
 
 #include <stdlib.h>
 #include <sys/types.h>
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 
-#include "Dogs/SimObj.h"
-#include "FGDK3/Widget.h"
+#include "Dogs/Code/Common/SimObj.h"
+#include "Common/Widget.h"
 
 #include "data_unk.h"
 #include "file_unk.h"

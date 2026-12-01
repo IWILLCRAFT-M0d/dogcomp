@@ -1,11 +1,11 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/Music.h"
-#include "FGDK3/Playstation2/IOPMem.h"
-#include "FGDK3/Playstation2/sifManager.h"
-#include "FGDK3/Playstation2/SoundManager.h"
+#include "Playstation2/Music.h"
+#include "Playstation2/IOPMem.h"
+#include "Playstation2/sifManager.h"
+#include "Playstation2/SoundManager.h"
 //Music_ObjectService header goes here
-#include "FGDK3/Playstation2/RunPath.h"
+#include "Playstation2/RunPath.h"
 //StdMem header goes here
 
 

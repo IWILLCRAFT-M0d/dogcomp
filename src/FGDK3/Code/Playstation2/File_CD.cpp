@@ -3,9 +3,9 @@
 #include <eekernel.h>
 #include <common/libcdvd.h>
 
-#include "FGDK3/Playstation2/File_CD.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/Playstation2/sifManager.h"
+#include "Playstation2/File_CD.h"
+#include "Common/ThrowCat.h"
+#include "Playstation2/sifManager.h"
 
 INCLUDE_ASM("asm/nonmatchings/FGDK3/Code/Playstation2/File_CD", func_00302D50);
 #ifdef NON_MATCHING

@@ -1,10 +1,10 @@
 #include "common.h"
 
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/Playstation2/sifManager.h"
-#include "FGDK3/Playstation2/TimSrv.h"
+#include "Common/ThrowCat.h"
+#include "Playstation2/sifManager.h"
+#include "Playstation2/TimSrv.h"
 
-#include "FGDK3/Playstation2/File_CD.h"
+#include "Playstation2/File_CD.h"
 
 #include <common/libcdvd.h>
 #include "unk.h"

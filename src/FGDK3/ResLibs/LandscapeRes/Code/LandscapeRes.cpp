@@ -1,8 +1,8 @@
 #include "common.h"
 
-#include "FGDK3/ResLibs/LandscapeRes/LandscapeRes.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/RelRecv.h"
+#include "LandscapeRes.h"
+#include "Common/ThrowCat.h"
+#include "Common/RelRecv.h"
 
 INCLUDE_RODATA("asm/nonmatchings/FGDK3/ResLibs/LandscapeRes/Code/LandscapeRes", D_004499A8); /* "DogsTaleLand" */
 

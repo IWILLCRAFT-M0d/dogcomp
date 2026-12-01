@@ -1,7 +1,7 @@
 #include "common.h"
 #include "unk.h"
 
-#include "FGDK3/Playstation2/Sound.h"
+#include "Playstation2/Sound.h"
 
 #include <eekernel.h>
 #include <libsdr.h>

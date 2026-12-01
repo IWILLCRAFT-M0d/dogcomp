@@ -1,7 +1,7 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/InpJoy5.h"
-#include "FGDK3/Playstation2/Controller.h"
+#include "Playstation2/InpJoy5.h"
+#include "Playstation2/Controller.h"
 
 Status InputJoy5_InternalInitialise() {
     return Status(0xFFFFFFFF, "c:/coding/fgdk3/Code/Playstation2/InpJoy5.cpp", 41);

@@ -1,9 +1,9 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/File_MemCard.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/Playstation2/sifManager.h"
-#include "FGDK3/Playstation2/TimSrv.h"
+#include "Playstation2/File_MemCard.h"
+#include "Common/ThrowCat.h"
+#include "Playstation2/sifManager.h"
+#include "Playstation2/TimSrv.h"
 
 #include <ee/libmc.h>
 #include "unk.h"

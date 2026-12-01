@@ -2,16 +2,16 @@
 //#include "unk.h"
 #include "resource_unk.h"
 
-#include "FGDK3/TextRes.h"
-#include "FGDK3/ResLibs/TextureRes/TextureRes.h"
-#include "FGDK3/FontRes.h"
-//#include "FGDK3/ResLibs/ShapeRes/ShapeRes.h"
-//#include "FGDK3/ResLibs/SoundRes/SoundRes.h"
-#include "Dogs/Creatres.h"
-//#include "FGDK3/ResLibs/LandscapeRes/LandscapeRes.h"
-//#include "FGDK3/ResLibs/AnimRes/AnimRes.h"
-//#include "FGDK3/ResLibs/ScriptRes/ScriptRes.h"
-#include "FGDK3/NavGraphRes.h"
+#include "Common/TextRes.h"
+#include "FGDK3/ResLibs/TextureRes/Code/TextureRes.h"
+#include "Common/FontRes.h"
+//#include "ResLibs/ShapeRes/ShapeRes.h"
+//#include "ResLibs/SoundRes/SoundRes.h"
+#include "Dogs/Code/Common/Creatres.h"
+//#include "ResLibs/LandscapeRes/LandscapeRes.h"
+//#include "ResLibs/AnimRes/AnimRes.h"
+//#include "ResLibs/ScriptRes/ScriptRes.h"
+#include "Common/NavGraphRes.h"
 //
 
 #ifdef NON_MATCHING

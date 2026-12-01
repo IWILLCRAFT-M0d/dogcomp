@@ -1,8 +1,8 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/MusicRes.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/RelRecv.h"
+#include "Playstation2/MusicRes.h"
+#include "Common/ThrowCat.h"
+#include "Common/RelRecv.h"
 
 
 #ifdef NON_MATCHING

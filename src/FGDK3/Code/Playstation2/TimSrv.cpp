@@ -1,6 +1,6 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/TimSrv.h"
+#include "Playstation2/TimSrv.h"
 #include <eekernel.h>
 
 INCLUDE_ASM("asm/nonmatchings/FGDK3/Code/Playstation2/TimSrv", func_0026A940);

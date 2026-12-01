@@ -4,10 +4,10 @@
 
 #include <libsdr.h>
 
-#include "FGDK3/Playstation2/SoundManager.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/Playstation2/sifManager.h"
-#include "FGDK3/Playstation2/RunPath.h"
+#include "Playstation2/SoundManager.h"
+#include "Common/ThrowCat.h"
+#include "Playstation2/sifManager.h"
+#include "Playstation2/RunPath.h"
 
 
 

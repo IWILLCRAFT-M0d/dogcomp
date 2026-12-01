@@ -1,8 +1,8 @@
 #include "common.h"
 
-#include "FGDK3/ResLibs/AnimRes/AnimRes.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/RelRecv.h"
+#include "AnimRes.h"
+#include "Common/ThrowCat.h"
+#include "Common/RelRecv.h"
 
 #include "unk.h"
 

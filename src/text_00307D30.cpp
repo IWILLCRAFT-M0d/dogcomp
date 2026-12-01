@@ -1,9 +1,9 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/File_MemCard.h"
-#include "FGDK3/Playstation2/File_CD.h"
-#include "FGDK3/Playstation2/File.h"
-#include "FGDK3/FileSystem_Zip.h"
+#include "Playstation2/File_MemCard.h"
+#include "Playstation2/File_CD.h"
+#include "Playstation2/File.h"
+#include "Common/FileSystem_Zip.h"
 
 #include "unk.h"
 

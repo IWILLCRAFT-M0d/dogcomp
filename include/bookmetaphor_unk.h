@@ -2,7 +2,7 @@
 #ifndef BOOKMETAPHOR_UNK_H
 #define BOOKMETAPHOR_UNK_H
 
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 #include "data_unk.h"
 #include "file_unk.h"
 

@@ -1,11 +1,11 @@
 #include "common.h"
 #include "unk.h"
 
-#include "FGDK3/Playstation2/IOPMem.h"
-#include "FGDK3/Playstation2/sifManager.h"
+#include "Playstation2/IOPMem.h"
+#include "Playstation2/sifManager.h"
 
 #include <ee/sifdev.h>
-#include "FGDK3/ThrowCat.h"
+#include "Common/ThrowCat.h"
 
 #ifdef NON_MATCHING
 

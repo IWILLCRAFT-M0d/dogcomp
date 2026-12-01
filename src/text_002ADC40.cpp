@@ -6,14 +6,14 @@
 #include "data_unk.h"
 #include "ge_unk.h"
 
-#include "FGDK3/Playstation2/IOPMem.h"
-#include "FGDK3/ThrowCat.h"
+#include "Playstation2/IOPMem.h"
+#include "Common/ThrowCat.h"
 
-#include "FGDK3/Playstation2/GE.h"
+#include "Playstation2/GE.h"
 #include <libdev.h>
 #include <libgraph.h>
 
-#include "FGDK3/Playstation2/GE_RenderHardware.h"
+#include "Playstation2/GE_RenderHardware.h"
 
 INCLUDE_ASM("asm/nonmatchings/text_002ADC40", func_002ADC40);
 // printf("Invalid micro-program table in GE_MicroProgMgr.cpp - Exiting\n");

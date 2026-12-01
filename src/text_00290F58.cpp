@@ -1,7 +1,7 @@
 #include "common.h"
 #include "debug.h"
 #include "unk.h"
-#include "Dogs/Game.h"
+#include "Dogs/Code/Common/Game.h"
 
 #include <libscf.h>
 #include <setjmp.h>

@@ -13,10 +13,10 @@ typedef struct {
     overlayInfo m_overlays[115];
 } s_D_0035FC48;
 
-#include "FGDK3/TextRes.h"
-#include "FGDK3/Playstation2/MusicRes.h"
-#include "FGDK3/NavGraphRes.h"
-#include "FGDK3/FontRes.h"
+#include "Common/TextRes.h"
+#include "Playstation2/MusicRes.h"
+#include "Common/NavGraphRes.h"
+#include "Common/FontRes.h"
 
 //extern Text_Resources D_0035FB10; // Text
 //extern void* D_0035FB28; // Texture

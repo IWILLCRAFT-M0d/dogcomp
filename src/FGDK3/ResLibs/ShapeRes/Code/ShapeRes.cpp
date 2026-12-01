@@ -1,7 +1,7 @@
 #include "common.h"
 
-#include "FGDK3/ResLibs/ShapeRes/ShapeRes.h"
-#include "FGDK3/ThrowCat.h"
+#include "ShapeRes.h"
+#include "Common/ThrowCat.h"
 
 #include "unk.h"
 

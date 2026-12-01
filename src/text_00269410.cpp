@@ -2,7 +2,7 @@
 #include "unk.h"
 #include "debug.h"
 
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 
 // tree34 split?
 INCLUDE_ASM("asm/nonmatchings/text_00269410", func_00269410); // unreferenced

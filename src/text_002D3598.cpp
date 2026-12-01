@@ -2,9 +2,9 @@
 #include "debug.h"
 #include "unk.h"
 
-#include "FGDK3/FontRes.h"
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/RelRecv.h"
+#include "Common/FontRes.h"
+#include "Common/ThrowCat.h"
+#include "Common/RelRecv.h"
 
 #include <stdio.h>
 #include <string.h>

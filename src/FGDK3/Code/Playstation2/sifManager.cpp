@@ -1,7 +1,7 @@
 #include "common.h"
 #include "data_unk.h"
 #include "file_unk.h"
-#include "FGDK3/Playstation2/sifManager.h"
+#include "Playstation2/sifManager.h"
 #include <libcdvd.h>
 #include <sifdev.h>
 #include <sifrpc.h>

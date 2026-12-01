@@ -2,7 +2,7 @@
 #ifndef SCRIPT_UNK_H
 #define SCRIPT_UNK_H
 
-#include "WorldObj.h"
+#include "Dogs/Code/Common/WorldObj.h"
 
 class Script {
     public:

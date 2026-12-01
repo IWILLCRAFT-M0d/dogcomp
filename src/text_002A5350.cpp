@@ -2,11 +2,11 @@
 #include "debug.h"
 #include "unk.h"
 
-#include "FGDK3/Playstation2/GE.h"
+#include "Playstation2/GE.h"
 #include <libdev.h>
 #include <libgraph.h>
 
-#include "FGDK3/Playstation2/GE_RenderHardware.h"
+#include "Playstation2/GE_RenderHardware.h"
 
 INCLUDE_ASM("asm/nonmatchings/text_002A5350", func_002A5350); // Create GE_PS2PrimVertices?
 

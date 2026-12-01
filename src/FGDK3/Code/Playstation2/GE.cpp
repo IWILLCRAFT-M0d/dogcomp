@@ -2,17 +2,17 @@
 #include "debug.h"
 #include "unk.h"
 
-#include "FGDK3/Playstation2/IOPMem.h"
+#include "Playstation2/IOPMem.h"
 #include <libscf.h>
 #include <ee/sifdev.h>
-#include "FGDK3/ThrowCat.h"
+#include "Common/ThrowCat.h"
 
-#include "FGDK3/Playstation2/GE.h"
+#include "Playstation2/GE.h"
 #include <libdev.h>
 #include <libgraph.h>
 
 
-#include "FGDK3/Playstation2/GE_RenderHardware.h"
+#include "Playstation2/GE_RenderHardware.h"
 #include "ge_unk.h"
 
 // Beginning of Playstation2/GE.cpp

@@ -3,11 +3,11 @@
 #include "unk.h"
 #include "data_unk.h"
 
-#include "FGDK3/Playstation2/sifManager.h"
+#include "Playstation2/sifManager.h"
 #include <sifcmd.h>
-#include "FGDK3/Playstation2/IOPMem.h"
-#include "FGDK3/Playstation2/GE.h"
-#include "FGDK3/Playstation2/RunPath.h"
+#include "Playstation2/IOPMem.h"
+#include "Playstation2/GE.h"
+#include "Playstation2/RunPath.h"
 
 #include <stdio.h>
 #include <string.h>

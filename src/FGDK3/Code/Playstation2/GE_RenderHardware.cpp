@@ -1,7 +1,7 @@
 #include "common.h"
 #include <eeregs.h>
 #include <libgraph.h>
-#include "FGDK3/Playstation2/GE_RenderHardware.h"
+#include "Playstation2/GE_RenderHardware.h"
 #include <stdio.h>
 #include <malloc.h>
 

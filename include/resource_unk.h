@@ -2,7 +2,7 @@
 #ifndef RESOURCE_UNK_H
 #define RESOURCE_UNK_H
 
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 
 class Resource_Generic {
     public:

@@ -1,6 +1,6 @@
 #include "common.h"
-#include "FGDK3/Playstation2/Thread.h"
-#include "FGDK3/Playstation2/sifManager.h"
+#include "Playstation2/Thread.h"
+#include "Playstation2/sifManager.h"
 
 #include <ee/eekernel.h>
 #include <stdlib.h>

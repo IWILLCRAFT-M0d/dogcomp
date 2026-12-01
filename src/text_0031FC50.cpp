@@ -1,7 +1,7 @@
 #include "common.h"
 
 #include <ee/eekernel.h>
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 
 INCLUDE_ASM("asm/nonmatchings/text_0031FC50", func_0031FC50);
 

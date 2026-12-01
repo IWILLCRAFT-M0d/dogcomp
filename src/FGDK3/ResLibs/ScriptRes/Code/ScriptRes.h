@@ -1,7 +1,7 @@
 #ifndef SCRIPTRES_H
 #define SCRIPTRES_H
 
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 
 extern void * const ScriptRes_StdInit_UsedModules[];
 

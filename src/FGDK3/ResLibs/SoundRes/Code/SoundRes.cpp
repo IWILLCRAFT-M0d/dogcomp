@@ -1,11 +1,11 @@
 #include "common.h"
 
-#include "FGDK3/Playstation2/Thread.h"
-#include "FGDK3/ResLibs/SoundRes/SoundRes.h"
+#include "Playstation2/Thread.h"
+#include "SoundRes.h"
 
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/RelRecv.h"
-#include "FGDK3/Playstation2/Sound.h"
+#include "Common/ThrowCat.h"
+#include "Common/RelRecv.h"
+#include "Playstation2/Sound.h"
 
 
 #ifdef NON_MATCHING

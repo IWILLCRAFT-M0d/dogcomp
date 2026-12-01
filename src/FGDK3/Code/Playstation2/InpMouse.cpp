@@ -2,11 +2,11 @@
 
 #include <eekernel.h>
 
-#include "FGDK3/Playstation2/InpMouse.h"
-#include "FGDK3/Playstation2/sifManager.h"
-#include "FGDK3/Playstation2/RunPath.h"
-#include "FGDK3/Inpdev.h"
-#include "FGDK3/Playstation2/InpKeybd.h"
+#include "Playstation2/InpMouse.h"
+#include "Playstation2/sifManager.h"
+#include "Playstation2/RunPath.h"
+#include "Common/Inpdev.h"
+#include "Playstation2/InpKeybd.h"
 
 
 #ifdef NON_MATCHING

@@ -2,9 +2,9 @@
 #include "unk.h"
 #include "debug.h"
 
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 
-#include "FGDK3/VirtualDesktop.h"
+#include "Common/VirtualDesktop.h"
 
 INCLUDE_ASM("asm/nonmatchings/text_002607A0", func_002607A0);
 

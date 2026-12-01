@@ -1,6 +1,6 @@
 #include "common.h"
 #include "ScriptRes.h"
-#include "FGDK3/ThrowCat.h"
+#include "Common/ThrowCat.h"
 
 #include "unk.h"
 #include "script_unk.h"

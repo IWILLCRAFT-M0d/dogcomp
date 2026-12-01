@@ -1,11 +1,11 @@
 #include "common.h"
 #include "unk.h"
-#include "FGDK3/ResLibs/TextureRes/TextureRes.h"
+#include "TextureRes.h"
 
-#include "FGDK3/ThrowCat.h"
-#include "FGDK3/RelRecv.h"
+#include "Common/ThrowCat.h"
+#include "Common/RelRecv.h"
 
-#include "FGDK3/Playstation2/GE.h"
+#include "Playstation2/GE.h"
 
 
 

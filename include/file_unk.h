@@ -2,7 +2,7 @@
 #ifndef FILE_UNK_H
 #define FILE_UNK_H
 
-#include "FGDK3/Playstation2/Thread.h"
+#include "Playstation2/Thread.h"
 #include "data_unk.h"
 
 /**
